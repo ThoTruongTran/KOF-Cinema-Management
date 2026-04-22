@@ -1,0 +1,14 @@
+.voucher-page-container { padding: 10px 0; }
+.voucher-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; margin-top: 20px; }
+.voucher-card-item { display: flex; border: 1px solid #e0e0e0; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 10px rgba(0,0,0,0.03); background: #fff; transition: transform 0.2s;}
+.voucher-card-item:hover { transform: translateY(-3px); box-shadow: 0 6px 15px rgba(0,0,0,0.08); border-color: #0b4a8e;}
+.voucher-left { background: linear-gradient(to bottom, #c84b5e, #a03042); color: white; display: flex; align-items: center; justify-content: center; width: 100px; border-right: 2px dashed #fff; position: relative;}
+/* Hiệu ứng răng cưa của vé */
+.voucher-left::before, .voucher-left::after { content: ''; position: absolute; right: -7px; width: 14px; height: 14px; background: #fff; border-radius: 50%; border-left: 1px solid #e0e0e0;}
+.voucher-left::before { top: -7px; }
+.voucher-left::after { bottom: -7px; }
+.voucher-icon { font-size: 36px; font-weight: bold; }
+.voucher-right { padding: 15px 20px; flex: 1; }
+.voucher-right h4 { margin: 0 0 10px 0; color: #333; font-size: 16px; line-height: 1.3;}
+.voucher-code-box { background: #f4f4f4; padding: 6px 10px; border-radius: 4px; display: inline-block; font-size: 14px; margin-bottom: 8px; color: #0b4a8e;}
+.voucher-right p { margin: 0; font-size: 13px; color: #888;}

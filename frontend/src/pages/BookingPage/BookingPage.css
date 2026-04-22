@@ -1,0 +1,64 @@
+.booking-page-container { width: 100%; padding-top: 15px;}
+.booking-table-wrapper { 
+    width: 100%; 
+    border: 1px solid #e0e0e0; 
+    border-radius: 4px; 
+    overflow: hidden; /* Cấm tuyệt đối thanh trượt */
+}
+.kof-custom-table { width: 100%; border-collapse: collapse; background-color: #fff; font-size: 13px; }
+.kof-custom-table th { 
+    background-color: #f4f4f4; 
+    color: #333; 
+    padding: 12px 8px; 
+    font-weight: 600; 
+    border-bottom: 2px solid #ddd; 
+    text-align: center; 
+    white-space: normal; /* Cho phép text tự rớt dòng để ôm form */
+}
+.kof-custom-table td { padding: 15px 10px; border-bottom: 1px solid #eee; border-right: 1px solid #f0f0f0; vertical-align: middle; color: #444; }
+.kof-custom-table td:last-child { border-right: none; }
+.movie-info-flex { display: flex; align-items: center; gap: 12px; min-width: 200px; }
+.mini-poster { width: 60px; height: 85px; object-fit: cover; border-radius: 4px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+.movie-name-text { font-weight: bold; color: #0b4a8e; line-height: 1.4; }
+.text-center { text-align: center; }
+.font-bold { font-weight: bold; }
+.sub-text { color: #888; font-size: 12px; margin-top: 3px; }
+.price-tag { color: #c84b5e; font-weight: 500; margin-top: 5px; }
+.points-column { font-size: 12px; min-width: 150px; }
+.point-plus { color: #2e7d32; font-weight: bold; margin-bottom: 2px; }
+.point-minus { color: #d32f2f; margin-bottom: 5px; }
+.point-expiry { color: #999; font-style: italic; }
+.no-data { padding: 40px; color: #999; font-style: italic; }
+
+/* --- CSS THÊM CHO TRẠNG THÁI VÉ HỦY --- */
+.status-badge {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: bold;
+    margin-top: 5px;
+    color: white;
+}
+
+.status-badge.completed {
+    background-color: #2e7d32; /* Xanh lá */
+}
+
+.status-badge.cancelled {
+    background-color: #d32f2f; /* Đỏ */
+}
+
+.text-strike {
+    text-decoration: line-through;
+    color: #999 !important;
+}
+
+.row-cancelled {
+    background-color: #fafafa;
+}
+
+.grayscale-img {
+    filter: grayscale(100%);
+    opacity: 0.6;
+}

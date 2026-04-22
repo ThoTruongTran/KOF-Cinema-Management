@@ -1,0 +1,68 @@
+.ticket-admin-container { padding: 25px; background-color: var(--color-bg-main, #f8f9fa); border-radius: 12px; }
+.admin-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px; border-bottom: 2px solid var(--color-light-pink); padding-bottom: 15px; }
+.admin-title { color: var(--color-dark-burgundy); margin: 0; display: flex; align-items: center; gap: 10px; font-size: 22px; }
+
+/* Thanh tìm kiếm */
+.search-box { position: relative; width: 350px; }
+.search-input { width: 100%; padding: 12px 15px 12px 40px; border: 2px solid var(--color-light-pink); border-radius: 8px; outline: none; transition: 0.3s; font-size: 14px; }
+.search-input:focus { border-color: var(--color-primary-red); box-shadow: 0 0 8px rgba(200, 75, 94, 0.2); }
+.search-icon { position: absolute; left: 15px; top: 50%; transform: translateY(-50%); color: #888; }
+
+/* Bảng vé */
+.admin-table { width: 100%; border-collapse: collapse; text-align: left; background: white; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-radius: 8px; overflow: hidden; }
+.admin-table th { padding: 15px; color: var(--color-dark-burgundy); font-size: 13px; text-transform: uppercase; background-color: var(--color-light-pink); font-weight: 900; }
+.admin-table td { padding: 15px; color: #333; font-size: 14px; border-bottom: 1px solid var(--color-light-pink); vertical-align: middle; }
+
+/* Badge trạng thái */
+.badge-status { padding: 5px 10px; border-radius: 4px; font-size: 12px; font-weight: bold; text-transform: uppercase; }
+.status-paid { background: #e8f5e9; color: #2e7d32; border: 1px solid #c8e6c9;}
+
+.price-text { color: var(--color-primary-red); font-weight: bold; font-size: 16px; }
+.action-btn { background: none; border: none; font-size: 18px; cursor: pointer; color: var(--color-dark-burgundy); transition: 0.2s; margin: 0 5px; }
+.action-btn:hover { transform: scale(1.2); color: var(--color-primary-red); }
+
+/* Modal Chi tiết vé */
+.ticket-detail-modal { background: white; width: 500px; border-radius: 15px; overflow: hidden; position: relative; }
+.ticket-top-red { background: var(--color-dark-burgundy); height: 80px; padding: 20px; color: white; text-align: center; }
+.ticket-info-body { padding: 30px; line-height: 2; }
+.detail-row { display: flex; justify-content: space-between; border-bottom: 1px dashed #ddd; margin-bottom: 12px; padding-bottom: 8px; }
+.detail-label { color: #888; font-size: 14px; }
+.detail-value { font-weight: bold; color: #333; text-align: right;}
+
+/* --- CSS THÊM CHO TRẠNG THÁI ĐÃ HỦY --- */
+.row-cancelled {
+    background-color: #f9f9f9;
+    opacity: 0.65; /* Làm mờ cả dòng */
+}
+
+/* Lớp phủ gạch ngang cho text */
+.text-strike {
+    text-decoration: line-through;
+    color: #999 !important;
+}
+
+/* Biến đổi huy hiệu ghế màu xanh thành màu đỏ gạch ngang */
+.status-cancelled {
+    background: #ffebee;
+    color: #c62828;
+    border: 1px solid #ffcdd2;
+    text-decoration: line-through;
+}
+
+/* Nhãn ĐÃ HỦY dưới mã hóa đơn */
+.status-cancelled-tag {
+    background: #d32f2f;
+    color: white;
+    display: inline-block;
+    margin-top: 6px;
+    padding: 3px 6px;
+    font-size: 11px;
+    font-weight: bold;
+    border-radius: 4px;
+    letter-spacing: 0.5px;
+}
+
+/* Đổi màu đỉnh Modal nếu là hóa đơn đã hủy */
+.ticket-top-red.bg-cancelled {
+    background-color: #7f8c8d; /* Đổi màu đỏ thành xám khói */
+}

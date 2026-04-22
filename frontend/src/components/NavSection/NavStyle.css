@@ -1,0 +1,289 @@
+* {
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.navbar {
+  position: fixed; 
+  top: 0;
+  left: 0;
+  width: 100vw; 
+  background-color: #6A1B24; 
+  backdrop-filter: blur(10px); 
+  -webkit-backdrop-filter: blur(10px); 
+  height: 80px; 
+  z-index: 9999; 
+  display: flex;
+  align-items: center;
+  box-shadow: 0 2px 15px rgba(106, 27, 36, 0.08); 
+  border-bottom: 1px solid rgba(217, 143, 166, 0.2);
+  margin: 0;
+}
+
+.nav-container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  height: 100%;
+}
+
+/* --- LOGO --- */
+.nav-logo {
+  position: relative;
+  width: 150px; 
+}
+
+.logo-image {
+  height: 100px; 
+  width: auto;
+  position: absolute; 
+  top: 50%;
+  transform: translateY(-50%);
+  left: 0;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 4px rgba(255, 255, 255, 0.948));
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.logo-image:hover {
+  transform: translateY(-50%) scale(1.1); 
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  text-transform: uppercase;
+  gap: 35px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: white; 
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: var(--color-primary-red, #c84b5e);
+  transform: translateY(-2px);
+}
+
+/* ========================================= */
+/* --- CỤM NÚT AUTH (STYLE RẠP PHIM VIP) --- */
+/* ========================================= */
+.header-auth-group {
+    display: flex;
+    align-items: center;
+    gap: 15px; 
+}
+
+/* Base chung cho cả 2 nút - ĐÃ THU NHỎ LẠI */
+.btn-header-login, 
+.btn-header-register {
+    width: 115px;      /* Cũ là 130px -> Thu lại còn 115px */
+    height: 38px;      /* Cũ là 42px -> Ép lùn xuống 38px */
+    display: flex; 
+    justify-content: center; 
+    align-items: center;     
+    font-size: 13px;   /* Cũ là 14px -> Chữ nhỏ lại xíu cho vừa khung */
+    font-weight: 800; 
+    letter-spacing: 0.5px; 
+    border-radius: 25px; 
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: inherit; 
+    box-sizing: border-box; 
+    padding: 0; 
+    position: relative;
+    overflow: hidden; 
+}
+
+/* 1. NÚT ĐĂNG NHẬP (Phát sáng Glow đỏ rực + Hiệu ứng nổi 3D) */
+.btn-header-login {
+    /* Gradient đỏ mận sáng để tạo cảm giác nút 3D */
+    background: linear-gradient(180deg, #e65c73 0%, #b01e2e 100%);
+    color: #ffffff;
+    border: none;
+    /* Bóng ngoài phát sáng + Bóng trong (inset) tạo vệt sáng bóng bẩy trên viền nút */
+    box-shadow: 0 0 15px rgba(230, 92, 115, 0.5), inset 0px 2px 5px rgba(255, 255, 255, 0.4);
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.btn-header-login:hover {
+    transform: translateY(-2px); /* Bay nhẹ lên khi đưa chuột vào */
+    /* Sáng rực rỡ hơn khi Hover */
+    box-shadow: 0 0 25px rgba(230, 92, 115, 0.8), inset 0px 2px 5px rgba(255, 255, 255, 0.6);
+    background: linear-gradient(180deg, #f06b82 0%, #c4273a 100%);
+}
+
+/* 2. NÚT ĐĂNG KÝ (Kính viền sáng mờ - Glassmorphism) */
+.btn-header-register {
+    background: rgba(255, 255, 255, 0.05); /* Nền kính mờ */
+    color: #ffffff;
+    border: 1.5px solid rgba(255, 255, 255, 0.4); /* Viền xám trắng sang trọng */
+    backdrop-filter: blur(5px);
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.05), inset 0 0 10px rgba(255, 255, 255, 0.02);
+}
+
+.btn-header-register:hover {
+    transform: translateY(-2px);
+    background: rgba(255, 255, 255, 0.15); /* Sáng viền và nền lên */
+    border-color: #ffffff;
+    box-shadow: 0 0 15px rgba(180, 65, 65, 0.2), inset 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+/* Responsive cho Mobile */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+  .logo-image {
+    height: 70px;
+  }
+}
+
+/* ========================================= */
+/* --- PHẦN CSS CHO DROPDOWN (Giữ nguyên) --- */
+/* ========================================= */
+.user-dropdown-container {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+    height: 100%; 
+    display: flex;
+    align-items: center;
+}
+
+.user-icon-circle {
+    width: 42px; 
+    height: 42px;
+    background-color: white; 
+    color: #6A1B24; 
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    transition: transform 0.2s;
+}
+
+.user-dropdown-container:hover .user-icon-circle {
+    transform: scale(1.05);
+}
+
+.user-dropdown-menu {
+    position: absolute;
+    top: 70px; 
+    right: 0;   
+    width: 280px; 
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    z-index: 10000; 
+    padding: 15px;
+    cursor: default; 
+    border-top: 3px solid #6A1B24; 
+}
+
+.dropdown-header h4 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: #333;
+    font-family: sans-serif; 
+}
+
+.dropdown-header p {
+    margin: 5px 0 0;
+    font-size: 0.9rem;
+    color: #777;
+    font-family: sans-serif;
+}
+
+.loyalty-points-group {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.loyalty-points-group label {
+    font-size: 0.85rem;
+    color: #888;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+.loyalty-value {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #d4a373; 
+}
+
+.points-label {
+    font-size: 0.8rem;
+    color: #d4a373;
+    margin-left: 3px;
+}
+
+.dropdown-body ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.dropdown-body li {
+    margin-bottom: 12px;
+}
+
+.dropdown-body a {
+    text-decoration: none;
+    font-size: 0.95rem;
+    color: #444;
+    transition: color 0.2s;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+.dropdown-body a:hover {
+    color: #6A1B24; 
+}
+
+.btn-logout-small {
+    width: 100%;
+    background-color: #fff9f9;
+    color: #c84b5e; 
+    border: 1px solid #c84b5e;
+    padding: 10px 0;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: sans-serif;
+}
+
+.btn-logout-small:hover {
+    background-color: #c84b5e;
+    color: white;
+}
+
+.dropdown-divider {
+    height: 1px;
+    background-color: #eaeaea;
+    margin: 15px 0;
+}
+
+.dropdown-divider-small {
+    height: 1px;
+    background-color: #f0f0f0;
+    margin: 10px 0;
+}

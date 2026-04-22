@@ -1,0 +1,17 @@
+.admin-layout-wrapper { display: flex; height: 100vh; background-color: var(--color-bg-main); font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+.admin-sidebar { width: 260px; background-color: var(--color-dark-burgundy); color: white; display: flex; flex-direction: column; box-shadow: 4px 0 10px rgba(0,0,0,0.1); z-index: 10; }
+
+.admin-logo-container { padding: 20px; text-align: center; border-bottom: 1px solid rgba(255,255,255,0.1); display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.admin-logo-img { width: 120px; height: auto; object-fit: contain; } /* Kích thước chuẩn cho logo */
+.admin-logo-text { color: var(--color-light-pink); margin: 0; font-size: 18px; font-weight: bold; letter-spacing: 1px; }
+
+.admin-nav { flex: 1; padding: 20px 0; }
+.admin-nav-link { display: flex; align-items: center; gap: 15px; padding: 15px 25px; color: var(--color-light-pink); text-decoration: none; font-size: 15px; font-weight: 500; transition: 0.3s; opacity: 0.8; }
+.admin-nav-link:hover { opacity: 1; background-color: rgba(255,255,255,0.05); }
+.admin-nav-link.active { opacity: 1; background-color: var(--color-primary-red); color: white; border-left: 4px solid var(--color-light-pink); }
+
+.admin-logout-area { padding: 20px; border-top: 1px solid rgba(255,255,255,0.1); }
+.admin-btn-logout { width: 100%; padding: 12px; background-color: transparent; color: var(--color-light-pink); border: 1px solid var(--color-light-pink); border-radius: 6px; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 10px; font-weight: bold; transition: 0.3s; }
+.admin-btn-logout:hover { background-color: var(--color-light-pink); color: var(--color-dark-burgundy); }
+
+.admin-content { flex: 1; padding: 30px; overflow-y: auto; }

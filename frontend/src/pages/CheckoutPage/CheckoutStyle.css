@@ -1,0 +1,264 @@
+.checkout-container {
+    max-width: 1200px;
+    margin: 120px auto 60px auto; /* Né cái Header fixed */
+    padding: 0 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.checkout-page-title {
+    font-size: 32px;
+    color: var(--color-dark-burgundy, #6A1B24);
+    font-weight: 900;
+    margin-bottom: 30px;
+    border-bottom: 3px solid #eee;
+    padding-bottom: 15px;
+}
+
+.checkout-layout {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+/* --- CỘT TRÁI --- */
+.checkout-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.checkout-block {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    border: 1px solid #eaeaea;
+}
+
+.block-title {
+    font-size: 22px;
+    color: #333;
+    margin: 0 0 5px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 900;
+}
+
+.block-icon {
+    color: var(--color-primary-red, #C84B5E);
+}
+
+.block-subtitle {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 25px;
+    font-style: italic;
+}
+
+/* Form Styling */
+.form-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+.form-group label {
+    font-weight: bold;
+    color: #444;
+}
+
+.form-group input {
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: inherit;
+    transition: all 0.3s;
+}
+
+.form-group input:focus {
+    border-color: var(--color-dark-burgundy, #6A1B24);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(106, 27, 36, 0.1);
+}
+
+/* Payment Methods Grid */
+.payment-methods-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.payment-card {
+    position: relative;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    padding: 20px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: #fdfdfd;
+}
+
+.payment-card:hover {
+    border-color: #aaa;
+    background: #f5f5f5;
+}
+
+.payment-card.active {
+    border-color: var(--color-primary-red, #C84B5E);
+    background: #fffafa;
+    box-shadow: 0 4px 15px rgba(200, 75, 94, 0.15);
+}
+
+.payment-logo {
+    font-size: 24px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.vnpay-logo { color: #005baa; }
+.momo-logo { color: #a50064; }
+.credit-logo { color: #1a1f71; }
+.ada-logo { color: #0033ad; }
+
+.payment-name {
+    font-size: 15px;
+    font-weight: bold;
+    color: #555;
+    text-align: center;
+}
+
+.check-icon {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    color: var(--color-primary-red, #C84B5E);
+    font-size: 20px;
+}
+
+/* Card Cardano nổi bật */
+.web3-card.active {
+    border-color: #0033ad;
+    background: #f0f4ff;
+    box-shadow: 0 4px 15px rgba(0, 51, 173, 0.15);
+}
+.web3-card.active .check-icon {
+    color: #0033ad;
+}
+
+/* --- CỘT PHẢI (Kế thừa base từ trang chọn ghế) --- */
+.checkout-right {
+    flex: 0 0 380px; /* Khóa cứng chiều rộng */
+}
+
+.checkout-summary {
+    background: #fff;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    border-top: 5px solid var(--color-dark-burgundy, #6A1B24);
+    position: sticky;
+    top: 100px;
+}
+
+.summary-main-title {
+    font-size: 20px;
+    text-align: center;
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px dashed #eee;
+}
+
+.summary-divider {
+    height: 2px;
+    background: #eee;
+    margin: 20px 0;
+}
+
+.summary-price-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.summary-price-row.discount {
+    color: #4CAF50;
+}
+
+.web3-notice {
+    margin-top: 15px;
+    padding: 10px;
+    background: #e8ebf5;
+    color: #0033ad;
+    border-radius: 6px;
+    font-size: 13px;
+    text-align: center;
+    font-style: italic;
+    border: 1px dashed #0033ad;
+}
+
+.web3-rate-box {
+    margin-bottom: 16px;
+    padding: 14px;
+    border: 1px solid #cfd8ff;
+    border-radius: 10px;
+    background: linear-gradient(180deg, #f7f9ff 0%, #eef3ff 100%);
+}
+
+.web3-rate-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 8px;
+    color: #233a7a;
+    font-size: 14px;
+}
+
+.web3-rate-row:last-of-type {
+    margin-bottom: 14px;
+}
+
+.btn-connect-wallet {
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 14px;
+    background: #0033ad;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.btn-connect-wallet:hover {
+    background: #00298a;
+}
+
+.btn-continue-checkout:disabled,
+.btn-connect-wallet:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}

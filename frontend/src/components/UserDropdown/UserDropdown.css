@@ -1,0 +1,126 @@
+/* --- Vùng chứa tổng --- */
+.user-dropdown-wrapper {
+    position: relative;
+    height: 80px; /* Bằng chiều cao Navbar để dễ bắt hover */
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.user-icon-trigger {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s;
+}
+
+.user-dropdown-wrapper:hover .user-icon-trigger {
+    transform: scale(1.1);
+}
+
+/* --- Khung menu chính --- */
+.user-dropdown-menu {
+    position: absolute;
+    top: 70px; 
+    right: 0; /* Đổi thành 0 để căn sát mép cái icon user */
+    width: 250px;
+    background-color: white;
+    border-radius: 4px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    
+    /* FIX LỖI BỊ CHE: Đẩy z-index lên mức cao nhất có thể */
+    z-index: 999999 !important; 
+    
+    /* Ẩn mặc định, thêm hiệu ứng mượt */
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+}
+
+/* CẦU NỐI TÀNG HÌNH: Giải quyết bệnh "chuột rút" rớt menu */
+.user-dropdown-menu::before {
+    content: '';
+    position: absolute;
+    top: -20px;
+    left: 0;
+    width: 100%;
+    height: 20px;
+    background-color: transparent;
+}
+
+/* Hiện menu khi hover */
+.user-dropdown-wrapper:hover .user-dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* --- Tam giác chỉ lên (Caret) --- */
+.dropdown-caret {
+    position: absolute;
+    top: -8px;
+    right: 15px; /* Chỉnh lại mũi tên cho cân giữa icon User */
+    width: 0; 
+    height: 0; 
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    border-bottom: 8px solid #C84B5E ; 
+}
+
+/* --- Header: Xin chào --- */
+.dropdown-greet {
+    background-color: #C84B5E; 
+    color: white;
+    padding: 12px 15px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 4px 4px 0 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* --- Danh sách List --- */
+.dropdown-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.dropdown-list li {
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.dropdown-list li:last-child {
+    border-bottom: none;
+}
+
+/* --- Format các thẻ Link/Nút bấm --- */
+.dropdown-list a, .logout-link {
+    display: flex;
+    align-items: center;
+    padding: 14px 15px;
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+    font-family: sans-serif;
+    transition: background-color 0.2s;
+    cursor: pointer;
+    /* FIX LỖI BỊ CHE: Đảm bảo phần chữ không bị rớt dòng hay tràn ra ngoài */
+    white-space: nowrap; 
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.dropdown-list a:hover, .logout-link:hover {
+    background-color: #f8f9fa;
+    color: #000;
+}
+
+.menu-icon {
+    font-size: 16px;
+    color: #777;
+    margin-right: 12px;
+    flex-shrink: 0; /* Ngăn chặn icon bị bóp méo */
+}

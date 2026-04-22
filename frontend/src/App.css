@@ -1,0 +1,25 @@
+:root {
+  /* Các màu từ bảng màu bạn gửi */
+  --color-light-pink: #F0D9E1;  /* Màu nền nhạt nhất (HEX đầu tiên) */
+  --color-medium-pink: #E5B7C6; /* Màu hồng trung bình (HEX thứ hai) */
+  --color-accent-pink: #D98FA6; /* Hồng đậm hơn chút */
+  --color-primary-red: #C84B5E; /* Đỏ hồng (điểm nhấn) */
+  --color-deep-red: #B01E2E;    /* Đỏ đậm */
+  --color-dark-burgundy: #6A1B24;/* Đỏ đô/nâu đậm (dùng cho nền hoặc chữ) */
+  
+  /* Màu bổ trợ */
+  --white: #ffffff;
+  --text-dark: #333333;
+}
+
+/* Reset CSS để tràn màn hình */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden; /* Ngăn chặn thanh cuộn ngang */
+}
+
+* {
+  box-sizing: border-box;
+}
